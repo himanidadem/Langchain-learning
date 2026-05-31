@@ -1,0 +1,32 @@
+# Virtual env
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env vars — NEVER commit these
+.env
+.env.local
+*.env
+
+# Vector DBs and large local files
+chroma_db/
+faiss_index/
+*.sqlite3
+
+# Local models
+*.gguf
+*.bin
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
